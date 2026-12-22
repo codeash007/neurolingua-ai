@@ -1,4 +1,4 @@
-# NLU Intelligence System — Requirements
+# NeuroLingua AI — Requirements
 
 ## Product goal
 Build a modern natural-language understanding workspace that accepts human-language text and presents interpretable intent, entity, sentiment, and keyword analysis.

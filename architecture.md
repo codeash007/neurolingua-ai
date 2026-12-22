@@ -1,4 +1,4 @@
-# NLU Intelligence System — Architecture & Design
+# NeuroLingua AI — Architecture & Design
 
 ## Technical architecture
 The first working slice is a Vite-powered React client with a modular component layer and a transparent local baseline analysis service. Browser storage is used only as a temporary client-side history layer. The next service boundary is a FastAPI API that will own validation, model orchestration, persistence, and real evaluation metrics. The UI keeps API-shaped result objects so replacing the local service does not require a page rewrite.
