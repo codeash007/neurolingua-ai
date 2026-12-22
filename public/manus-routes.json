@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Dashboard"},{"path":"/analyzer","title":"Text Analyzer"},{"path":"/analytics","title":"Model Analytics"},{"path":"/history","title":"Analysis History"},{"path":"/settings","title":"Settings"}]}
