@@ -29,6 +29,8 @@
 .creator-card p strong { color: var(--text); font-weight: 500; }
 .creator-card a { color: var(--cyan); font: 10px var(--mono); text-decoration: none; }
 .creator-card a:hover, .creator-watermark a:hover { text-decoration: underline; }
+.clear-button { display: inline-flex; align-items: center; gap: 4px; border: 1px solid rgba(242,124,140,.25); color: var(--red); background: rgba(242,124,140,.06); border-radius: 4px; padding: 6px 8px; font-size: 10px; }
+.clear-button:hover { border-color: rgba(242,124,140,.55); background: rgba(242,124,140,.12); }
 .creator-watermark { position: fixed; z-index: 4; right: 24px; bottom: 13px; display: flex; align-items: center; gap: 7px; color: rgba(124,141,164,.62); font: 9px var(--mono); pointer-events: none; }
 .creator-watermark strong { color: rgba(232,240,251,.72); font-weight: 500; }
 .creator-watermark a { color: rgba(70,215,255,.66); text-decoration: none; pointer-events: auto; }

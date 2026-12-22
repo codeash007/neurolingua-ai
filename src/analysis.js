@@ -14,6 +14,7 @@ const INTENTS = [
 const STOPWORDS = new Set(['the', 'a', 'an', 'is', 'are', 'to', 'from', 'for', 'of', 'and', 'or', 'i', 'you', 'my', 'me', 'this', 'that', 'on', 'in', 'it', 'with', 'can', 'do', 'please', 'want', 'need']);
 const POSITIVE = new Set(['love', 'great', 'good', 'helpful', 'happy', 'excellent', 'amazing', 'thanks', 'thank']);
 const NEGATIVE = new Set(['bad', 'terrible', 'awful', 'hate', 'unhappy', 'poor', 'worst', 'broken', 'disappointed', 'problem', 'error']);
+const MONTH_NAMES = new Set(['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']);
 
 function words(text) {
   return text.toLowerCase().match(/[a-z]+(?:'[a-z]+)?/g) || [];
@@ -40,7 +41,7 @@ function findEntities(text) {
   for (const match of text.matchAll(datePattern)) entities.push({ text: match[0], label: 'DATE' });
   for (const match of text.matchAll(moneyPattern)) entities.push({ text: match[0], label: 'MONEY' });
   for (const match of text.matchAll(capitalizedPattern)) {
-    if (!['I', 'The', 'Can', 'Please', 'My'].includes(match[0])) entities.push({ text: match[0], label: 'GPE / PROPER' });
+    if (!['I', 'The', 'Can', 'Please', 'My'].includes(match[0]) && !MONTH_NAMES.has(match[0])) entities.push({ text: match[0], label: 'GPE / PROPER' });
   }
   return entities.slice(0, 8);
 }
