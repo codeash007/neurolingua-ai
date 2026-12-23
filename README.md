@@ -21,7 +21,7 @@ The Model Analytics screen intentionally does not show invented performance numb
 
 ## Verified functionality
 
-The current deployed version has been tested for navigation, text analysis, intent classification, entity extraction, sentiment analysis, keyword extraction, confidence display, processing time, Clear/Reset, history search, intent filtering, JSON export, record deletion, Model Analytics, Settings, watermark/contact links, Render loading, and browser console errors.
+The repository contains analyzer regression tests. Browser and deployment checks described by earlier project notes are not reproduced by the repository test suite.
 
 The automated analyzer regression suite currently passes all tests:
 
